@@ -39,7 +39,7 @@ export async function fetchTurmasEAlunos(): Promise<Turma[]> {
   const { data: turmasData, error: errTurmas } = await supabase
     .from('turmas')
     .select('*')
-    .ilike('nivel', '%EF%')
+    .ilike('nivel', '%EMT%')
     .order('nome');
 
   if (errTurmas || !turmasData || turmasData.length === 0) {
